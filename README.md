@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: Chưa thực hiện; cần một người khác đọc trang trong 2 phút.
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa kiểm tra.
+- Người đọc: Codex (AI), theo yêu cầu của người nộp; đây là phản hồi của AI, chưa thay thế bài test với một người khác theo đề.
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: AI trả lời được cả 3 câu; chưa kiểm tra thời gian đọc hay thử với người thật.
+
+Phản hồi của AI: (1) Bán trợ lý tư vấn tin nhắn cho trung tâm tiếng Anh, thu tiền theo hội thoại hoàn thành. (2) Giá 6.000 đ và chi phí 1.821 đ mỗi cuộc cho biên gộp 69,7% trước chia đối tác; sau chia còn 56,7%. (3) Khách được tiếp cận qua đối tác EduManager giả định và sử dụng trên Zalo OA; cơ sở tin cậy hiện có là mô hình chi phí, còn eval và chính sách dữ liệu phải được xác minh.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| Chưa có câu hỏi: chưa thực hiện test | Chưa có chỉnh sửa từ phản hồi người đọc; người nộp cần cập nhật sau khi test. |
+| Cuộc chuyển người có tính phí không? Biên 69,7% tính trước hay sau chia đối tác? | Ghi rõ không thu phí cuộc chuyển người và biên 69,7% là trước chia đối tác ngay tại ô giá. |

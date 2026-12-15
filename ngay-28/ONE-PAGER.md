@@ -11,8 +11,8 @@ Tất cả số vận hành là giả định tình huống A; chưa có khách,
 
 ## 2 · Trả theo cái gì
 
-- Value metric: Usage, mỗi hội thoại hoàn thành không chuyển người, không mở lại trong 24 giờ · Vì sao: attribution thấp, autonomy trung bình theo đề; log giúp đối soát, chưa chứng minh doanh thu tăng thêm.
-- Chi phí mỗi job: 1.821 đ · Sàn: 5.462 đ/job · Trần: 6.000 đ/job · Giá bán: 6.000 đ/job · Biên lãi gộp: 69,7%.
+- Value metric: Usage, mỗi hội thoại hoàn thành không chuyển người, không mở lại trong 24 giờ; không thu phí cuộc chuyển người · Vì sao: attribution thấp, autonomy trung bình theo đề; log giúp đối soát, chưa chứng minh doanh thu tăng thêm.
+- Chi phí mỗi job: 1.821 đ · Sàn: 5.462 đ/job · Trần: 6.000 đ/job · Giá bán: 6.000 đ/job · Biên lãi gộp: 69,7% trước chia đối tác.
 - Ngưỡng sống còn: 53,1% containment · Eval hiện tại: 70,0% giả định của đề, chưa đo thật.
 
 ## 3 · Gặp khách ở đâu
