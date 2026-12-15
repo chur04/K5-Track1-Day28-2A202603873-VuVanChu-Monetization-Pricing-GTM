@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Vũ Văn Chủ
+- Mã học viên: 2A202603873
+- Lớp: K5 Track 1 (theo tên repo, cần người nộp xác nhận)
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Trung tâm tiếng Anh trả giả định 6.000 đ cho mỗi cuộc tư vấn được trợ lý hoàn thành.
+- Dòng 2 · Mỗi đơn vị có lãi không: Chi phí 1.821 đ/cuộc hoàn thành cho biên gộp 69,7% trước chia đối tác theo mô hình.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Thử giới thiệu qua EduManager có 1.200 trung tâm giả định; bảng tính có sẵn nhưng eval và điều khoản dữ liệu còn phải xây dựng.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Chưa thực hiện; cần một người khác đọc trang trong 2 phút.
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa kiểm tra.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Chưa có câu hỏi: chưa thực hiện test | Chưa có chỉnh sửa từ phản hồi người đọc; người nộp cần cập nhật sau khi test. |
